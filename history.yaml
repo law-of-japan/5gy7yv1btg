@@ -1,0 +1,101 @@
+schemaVersion: loj-history/v1alpha2
+record:
+  id: 5gy7yv1btg
+  label: 天皇の即位の日及び即位礼正殿の儀の行われる日を休日とする法律（平成三十年法律第九十九号）
+sources:
+- id: kanpo
+  kind: promulgation
+  title: 官報 号外第276号 平成30年12月14日 64頁（内閣府の官報発行サイトの頁PDF）
+  uri: https://www.kanpo.go.jp/old/20181214/20181214g00276/pdf/20181214g002760064.pdf
+  glyphPreservation: preserved
+  artifacts:
+  - digest: sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67
+    mediaType: application/pdf
+    size: 134648
+    part: 64頁
+    retrieved:
+      from: https://www.kanpo.go.jp/old/20181214/20181214g00276/pdf/20181214g002760064.pdf
+      at: '2026-12-30'
+- id: ndl-hourei
+  kind: index
+  title: 国立国会図書館 日本法令索引 天皇の即位の日及び即位礼正殿の儀の行われる日を休日とする法律（平成30年12月14日法律第99号）の法令沿革（2026年12月30日閲覧）
+  uri: https://hourei.ndl.go.jp/simple/detail?lawId=0000146592
+  artifacts:
+  - digest: sha256:2ed1d73ef7abf05229dfa4f9243e1b336e9e5d76d58a864f8feeacc0711f02b6
+    mediaType: text/html
+    size: 33029
+    retrieved:
+      from: https://hourei.ndl.go.jp/simple/detail?lawId=0000146592
+      at: '2026-12-30'
+- id: egov-revisions
+  kind: egov
+  title: e-Gov法令API v2 法令履歴一覧 430AC0000000099（2026年12月30日取得）
+  uri: https://laws.e-gov.go.jp/api/2/law_revisions/430AC0000000099
+  artifacts:
+  - digest: sha256:00de79421b081bd9348ff29bf0e77475247c3697e19f923450d8f7b1ab1aa8ad
+    mediaType: application/json
+    size: 1063
+    retrieved:
+      from: https://laws.e-gov.go.jp/api/2/law_revisions/430AC0000000099
+      at: '2026-12-30'
+relations: []
+revisions:
+- id: k29sp5s6
+  label: 制定時
+  origin: enactment
+  effective:
+    state: derived
+    raw: この法律は、公布の日から施行し
+    rule: 公布の日から
+    calc:
+      op: sameDay
+    base:
+      state: date
+      value: '2018-12-14'
+      raw: 平成三十年十二月十四日
+      precision: day
+      evidence:
+      - source: kanpo
+        locator: 64頁 公布文の日付、欄外の発行日
+      verification:
+        state: confirmed
+    value: '2018-12-14'
+    evidence:
+    - source: kanpo
+      locator: 64頁 附則第一条
+    verification:
+      state: confirmed
+  applicability:
+    state: conditions
+    conditions:
+    - scope:
+        text: 天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号）第二条の規定による天皇の即位
+      text: この法律は、公布の日から施行し、天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号）第二条の規定による天皇の即位に関して適用する。
+      evidence:
+      - source: kanpo
+        locator: 64頁 附則第一条
+      verification:
+        state: confirmed
+  text:
+    status: complete
+    sources:
+    - source: kanpo
+      locator: 64頁 法律第九十九号（題名から附則第三条まで）
+      artifacts:
+      - sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67
+    glyphCheck: unverified
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報正誤は調査していない
+  status: active
+coverage:
+  state: confirmed
+  surveyed:
+  - text: 日本法令索引の法令沿革は0件で、効力を有効とし、改正・廃止・失効の記録はない。
+    evidence:
+    - source: ndl-hourei
+      locator: 1. 法令・法案の基本情報（効力）、2. 法令沿革（0件）
+  - text: e-Gov法令APIの法令履歴も制定時の1件だけを挙げ、公布日と施行日（2018年12月14日）は収録した版と一致する。現行の版も制定時の版で、未施行の改正はない。
+    evidence:
+    - source: egov-revisions
+      locator: revisions（1件）

@@ -1,0 +1,247 @@
+{
+ "schemaVersion": "loj-collation/v1alpha1",
+ "entries": [
+  {
+   "nodes": [
+    "5gy7yv1btg"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 題名",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "天皇の即位の日及び即位礼正殿の儀の行われる日を休日とする法律",
+    "text": ""
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/main/paragraph/1"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 本則",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "",
+    "text": "天皇の即位の日及び即位礼正殿の儀の行われる日は、休日とする。\n"
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "附　則",
+    "text": ""
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/1"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第一条",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "第一条（施行期日等）",
+    "text": ""
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/1/paragraph/1"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第一条",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "",
+    "text": "この法律は、公布の日から施行し、天皇の退位等に関する皇室典範特例法（平成二十九年法律第六十三号）第二条の規定による天皇の即位に関して適用する。\n"
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/2"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第二条",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "第二条（他の法令の適用）",
+    "text": ""
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/2/paragraph/1"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第二条第一項",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "",
+    "text": "本則の規定により休日となる日は、国民の祝日に関する法律（昭和二十三年法律第百七十八号）に規定する国民の祝日として、同法第三条第二項及び第三項の規定の適用があるものとする。\n"
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/2/paragraph/2"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第二条第二項",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "２",
+    "text": "２　本則及び前項の規定により休日となる日は、他の法令（国民の祝日に関する法律を除く。）の規定の適用については、同法に規定する休日とする。\n"
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/3"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第三条",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "第三条（この法律の失効）",
+    "text": ""
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/3/paragraph/1"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第三条第一項",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "",
+    "text": "この法律（次項を除く。）は、天皇の退位等に関する皇室典範特例法が同法附則第二条の規定により効力を失ったときは、その効力を失う。\n"
+   }
+  },
+  {
+   "nodes": [
+    "5gy7yv1btg/supplement/original/article/3/paragraph/2"
+   ],
+   "evidence": [
+    {
+     "source": "kanpo",
+     "locator": "64頁 附則第三条第二項",
+     "artifacts": [
+      "sha256:ffb0319091bf066591a436881d21918e9cfb8d10762dd7be6b819d2834d1ba67"
+     ]
+    }
+   ],
+   "verification": {
+    "state": "unverified",
+    "reason": "人の確認を受けていない"
+   },
+   "transcription": {
+    "display": "２",
+    "text": "２　前項の場合において必要な経過措置は、政令で定める。\n"
+   }
+  }
+ ]
+}
